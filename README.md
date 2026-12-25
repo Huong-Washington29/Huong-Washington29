@@ -1,16 +1,26 @@
-## Hi there 👋
+# Good morning, I'm Huong-Washington29 🔥
 
-<!--
-**Huong-Washington29/Huong-Washington29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · Currently learning Java
 
-Here are some ideas to get you started:
+I'm a backend engineer. Here for the commits. Writing from Montreal, QC.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🌱 Learning Spanish and Arabic
+- 🎯 Interested in type systems and debugging
+- 🔭 Currently building a home lab setup
+
+## Tech I use
+
+- `JavaScript & Node.js`
+- `Dart`
+- `Python & Django`
+- `Perl`
+- `C & Linux`
+- `Swift & iOS`
+- `Elixir`
+
+## Away from the keyboard
+
+- Loves electronics
+- Usually outside when the weather cooperates
